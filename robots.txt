@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cheat-li.github.io/escape-index/sitemap.xml
